@@ -1,0 +1,203 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>3D in der Archaeologie</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="icon" href="/Portfolio-Images/pata.png" type="image/png">
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="index.html" class="logo">
+									<span class="symbol"><img src="/Portfolio-Images/pata.png" alt="" /></span><span class="title">IT-Zertifikat</span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">Menu</a></li>
+									</ul>
+								</nav>
+
+						</div>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<h2>Menu</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="page1.html">Digitalisierung eines analogen Objekts</a></li>
+							<li><a href="page2.html">Prometheus</a></li>
+							<li><a href="page3.html">Text als Gegenstand</a></li>
+							<li><a href="page4.html">Ki & Vergangenheit</a></li>
+							<li><a href="page5.html">Cave Besuch</a></li>
+							<li><a href="page6.html">Losbuch</a></li>
+							<li><a href="page7.html">Repositorien</a></li>
+							<li><a href="page8.html">3D in der Archaeologie</a></li>
+							<li><a href="page9.html">Exkursion USB</a></li>
+							<li><a href="elements.html">Elements</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+							<a href="https://lehre.idh.uni-koeln.de/lehrveranstaltungen/sommersemester-2025/it-zertifikat-der-phil.fak-dop/digitale-objekte-mit-einer-3-dimension/"><h1>3D in der Archaeologie</h1></a>
+							<h4>Presentation made by <a href="https://archaeologie.phil-fak.uni-koeln.de/personen/anja-wutte">Anja Wutte</a></h4>
+							<p>How?</p>
+							<p>Laser, scan, + Drohne, CAD Programme, Objektdurchleuchtung (RöntgenCT)</p>
+							<p>The cameras take pictures from different angles to create a 3D model.</p>
+
+							<section class="gallery-section">
+								<h2>3D-Fotos</h2>
+								<div class="carousel">
+									<div class="carousel-view">
+										<button class="carousel-control prev" type="button" aria-label="Vorheriges Foto" id="prevPhoto">&lt;</button>
+										<div class="carousel-track" id="carouselTrack"></div>
+										<button class="carousel-control next" type="button" aria-label="Nächstes Foto" id="nextPhoto">&gt;</button>
+									</div>
+								</div>
+								<div class="carousel-dots" id="carouselDots"></div>
+							</section>
+
+							<section class="gallery-section">
+								<h2>3D-Videos</h2>
+								<div class="video-grid" id="videoGallery"></div>
+							</section>
+						</div>
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<section>
+								<h2>Get in touch</h2>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<input type="text" name="name" id="name" placeholder="Name" />
+										</div>
+										<div class="field half">
+											<input type="email" name="email" id="email" placeholder="Email" />
+										</div>
+										<div class="field">
+											<textarea name="message" id="message" placeholder="Message"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Send" class="primary" /></li>
+									</ul>
+								</form>
+							</section>
+							<section>
+								<h2>Follow</h2>
+								<ul class="icons">
+									<li><a href="https://www.linkedin.com/in/javiera-nancupil-3179a41b5/" class="icon brands style2 fa-linkedin"><span class="label">Linkedin</span></a></li>
+									<li><a href="#" class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
+									<li><a href="#" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
+								</ul>
+							</section>
+							<ul class="copyright">
+								<li>&copy; Untitled. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script>
+				const photoFiles = [
+					'IMG_5150.jpeg', 'IMG_5155.jpeg', 'IMG_5156.jpeg', 'IMG_5157.jpeg', 'IMG_5158.jpeg', 'IMG_5159.jpeg', 'IMG_5160.jpeg', 'IMG_5161.jpeg', 'IMG_5162.jpeg', 'IMG_5163.jpeg', 'IMG_5164.jpeg'
+				];
+				const videoFiles = [
+					'IMG_5151.MOV', 'IMG_5152.MOV'
+				];
+
+				const track = document.getElementById('carouselTrack');
+				const dots = document.getElementById('carouselDots');
+				const prevButton = document.getElementById('prevPhoto');
+				const nextButton = document.getElementById('nextPhoto');
+				let currentIndex = 0;
+				let autoplayTimer;
+
+				function renderPhotos() {
+					photoFiles.forEach((file, index) => {
+						const slide = document.createElement('div');
+						slide.className = 'carousel-slide';
+						slide.innerHTML = `<img src="Portfolio-Images/3D-foto/${file}" alt="3D Foto ${index + 1}" loading="lazy" />`;
+						track.appendChild(slide);
+
+						const dot = document.createElement('button');
+						dot.className = 'carousel-dot';
+						dot.type = 'button';
+						dot.setAttribute('aria-label', `Zu Foto ${index + 1}`);
+						dot.addEventListener('click', () => showPhoto(index));
+						dots.appendChild(dot);
+					});
+				}
+
+				function showPhoto(index) {
+					currentIndex = (index + photoFiles.length) % photoFiles.length;
+					track.style.transform = `translateX(-${currentIndex * 100}%)`;
+					Array.from(dots.children).forEach((dot, dotIndex) => {
+						dot.classList.toggle('active', dotIndex === currentIndex);
+					});
+					resetAutoplay();
+				}
+
+				function nextPhoto() {
+					showPhoto(currentIndex + 1);
+				}
+
+				function prevPhoto() {
+					showPhoto(currentIndex - 1);
+				}
+
+				function resetAutoplay() {
+					clearInterval(autoplayTimer);
+					autoplayTimer = setInterval(nextPhoto, 5000);
+				}
+
+				prevButton.addEventListener('click', prevPhoto);
+				nextButton.addEventListener('click', nextPhoto);
+				renderPhotos();
+				showPhoto(0);
+				resetAutoplay();
+
+				const videoGallery = document.getElementById('videoGallery');
+				videoFiles.forEach((file, index) => {
+					const card = document.createElement('div');
+					card.className = 'video-card';
+					card.innerHTML = `
+						<video controls preload="metadata">
+							<source src="Portfolio-Images/3D-video/${file}" type="video/mp4">
+						</video>
+						<p>Video ${index + 1}</p>
+					`;
+					videoGallery.appendChild(card);
+				});
+			</script>
+
+	</body>
+</html>

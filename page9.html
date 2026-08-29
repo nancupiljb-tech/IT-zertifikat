@@ -1,0 +1,208 @@
+<!DOCTYPE HTML>
+<!--
+	Phantom by HTML5 UP
+	html5up.net | @ajlkn
+	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+	<head>
+		<title>Exkursion USB</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<link rel="icon" href="/Portfolio-Images/pata.png" type="image/png">
+	</head>
+	<body class="is-preload">
+		<!-- Wrapper -->
+			<div id="wrapper">
+
+				<!-- Header -->
+					<header id="header">
+						<div class="inner">
+
+							<!-- Logo -->
+								<a href="index.html" class="logo">
+									<span class="symbol"><img src="/Portfolio-Images/pata.png" alt="" /></span><span class="title">IT-Zertifikat</span>
+								</a>
+
+							<!-- Nav -->
+								<nav>
+									<ul>
+										<li><a href="#menu">Menu</a></li>
+									</ul>
+								</nav>
+
+						</div>
+					</header>
+
+				<!-- Menu -->
+					<nav id="menu">
+						<h2>Menu</h2>
+						<ul>
+							<li><a href="index.html">Home</a></li>
+							<li><a href="page1.html">Digitalisierung eines analogen Objekts</a></li>
+							<li><a href="page2.html">Prometheus</a></li>
+							<li><a href="page3.html">Text als Gegenstand</a></li>
+							<li><a href="page4.html">Ki & Vergangenheit</a></li>
+							<li><a href="page5.html">Cave Besuch</a></li>
+							<li><a href="page6.html">Losbuch</a></li>
+							<li><a href="page7.html">Repositorien</a></li>
+							<li><a href="page8.html">3D in der Archaeologie</a></li>
+							<li><a href="page9.html">Exkursion USB</a></li>
+							<li><a href="elements.html">Elements</a></li>
+						</ul>
+					</nav>
+
+				<!-- Main -->
+					<div id="main">
+						<div class="inner">
+							<a href="https://ub.uni-koeln.de">
+								<h1>Exkursion USB</h1>
+							</a>
+						<p>We went on an exkursion to the USB, specially to the center for digital humanities where they have the machines for all kind of digitialization of books.</p>
+						<p>We got a tour made by <a href="https://ub.uni-koeln.de/die-usb/ansprechpartnerinnen/bestandserhaltung-und-digitalisierung">Dr. Christiane Hoffrath</a></p>
+						<p>All my impressions, images and videos are below, the tour was very intersting, super </p>
+
+						<section class="gallery-section">
+							<h2>Fotocarousel</h2>
+							<div class="carousel">
+								<div class="carousel-view">
+									<button class="carousel-control prev" type="button" aria-label="Vorheriges Foto" id="prevPhoto">&lt;</button>
+									<div class="carousel-track" id="carouselTrack"></div>
+									<button class="carousel-control next" type="button" aria-label="Nächstes Foto" id="nextPhoto">&gt;</button>
+								</div>
+							</div>
+							<div class="carousel-dots" id="carouselDots"></div>
+						</section>
+
+						<section class="gallery-section">
+							<h2>Video-Galerie</h2>
+							<div class="video-grid" id="videoGallery"></div>
+						</section>					
+						</div>
+					</div>
+
+				<!-- Footer -->
+					<footer id="footer">
+						<div class="inner">
+							<section>
+								<h2>Get in touch</h2>
+								<form method="post" action="#">
+									<div class="fields">
+										<div class="field half">
+											<input type="text" name="name" id="name" placeholder="Name" />
+										</div>
+										<div class="field half">
+											<input type="email" name="email" id="email" placeholder="Email" />
+										</div>
+										<div class="field">
+											<textarea name="message" id="message" placeholder="Message"></textarea>
+										</div>
+									</div>
+									<ul class="actions">
+										<li><input type="submit" value="Send" class="primary" /></li>
+									</ul>
+								</form>
+							</section>
+							<section>
+								<h2>Follow</h2>
+								<ul class="icons">
+									<li><a href="https://www.linkedin.com/in/javiera-nancupil-3179a41b5/" class="icon brands style2 fa-linkedin"><span class="label">Linkedin</span></a></li>
+									<li><a href="#" class="icon solid style2 fa-phone"><span class="label">Phone</span></a></li>
+									<li><a href="#" class="icon solid style2 fa-envelope"><span class="label">Email</span></a></li>
+								</ul>
+							</section>
+							<ul class="copyright">
+								<li>&copy; Untitled. All rights reserved</li><li>Design: <a href="http://html5up.net">HTML5 UP</a></li>
+							</ul>
+						</div>
+					</footer>
+
+			</div>
+
+		<!-- Scripts -->
+			<script src="assets/js/jquery.min.js"></script>
+			<script src="assets/js/browser.min.js"></script>
+			<script src="assets/js/breakpoints.min.js"></script>
+			<script src="assets/js/util.js"></script>
+			<script src="assets/js/main.js"></script>
+			<script>
+				const photoFiles = [
+					'IMG_5205.jpg', 'IMG_5207.jpeg', 'IMG_5208.jpeg', 'IMG_5209.jpeg', 'IMG_5210.jpeg', 'IMG_5211.jpeg',
+					'IMG_5213.jpg', 'IMG_5215.jpg', 'IMG_5217.jpg', 'IMG_5219.jpeg', 'IMG_5223.jpeg', 'IMG_5224.jpeg',
+					'IMG_5225.jpeg', 'IMG_5226.jpeg', 'IMG_5227.jpeg', 'IMG_5228.jpeg', 'IMG_5229.jpeg', 'IMG_5230.jpeg',
+					'IMG_5231.jpeg', 'IMG_5233.jpeg', 'IMG_5234.jpeg', 'IMG_5235.jpeg', 'IMG_5236.jpeg', 'IMG_5237.jpeg',
+					'IMG_5238.jpeg', 'IMG_5239.jpeg'
+				];
+				const videoFiles = [
+					'IMG_5206.MOV', 'IMG_5216.MOV', 'IMG_5218.MOV', 'IMG_5221.MOV', 'IMG_5222.MOV', 'IMG_5232.MOV'
+				];
+
+				const track = document.getElementById('carouselTrack');
+				const dots = document.getElementById('carouselDots');
+				const prevButton = document.getElementById('prevPhoto');
+				const nextButton = document.getElementById('nextPhoto');
+				let currentIndex = 0;
+				let autoplayTimer;
+
+				function renderPhotos() {
+					photoFiles.forEach((file, index) => {
+						const slide = document.createElement('div');
+						slide.className = 'carousel-slide';
+						slide.innerHTML = `<img src="Portfolio-Images/usb-fotos/${file}" alt="Foto ${index + 1} der USB-Exkursion" loading="lazy" />`;
+						track.appendChild(slide);
+
+						const dot = document.createElement('button');
+						dot.className = 'carousel-dot';
+						dot.type = 'button';
+						dot.setAttribute('aria-label', `Zu Foto ${index + 1}`);
+						dot.addEventListener('click', () => showPhoto(index));
+						dots.appendChild(dot);
+					});
+				}
+
+				function showPhoto(index) {
+					currentIndex = (index + photoFiles.length) % photoFiles.length;
+					track.style.transform = `translateX(-${currentIndex * 100}%)`;
+					Array.from(dots.children).forEach((dot, dotIndex) => {
+						dot.classList.toggle('active', dotIndex === currentIndex);
+					});
+					resetAutoplay();
+				}
+
+				function nextPhoto() {
+					showPhoto(currentIndex + 1);
+				}
+
+				function prevPhoto() {
+					showPhoto(currentIndex - 1);
+				}
+
+				function resetAutoplay() {
+					clearInterval(autoplayTimer);
+					autoplayTimer = setInterval(nextPhoto, 5000);
+				}
+
+				prevButton.addEventListener('click', prevPhoto);
+				nextButton.addEventListener('click', nextPhoto);
+				renderPhotos();
+				showPhoto(0);
+				resetAutoplay();
+
+				const videoGallery = document.getElementById('videoGallery');
+				videoFiles.forEach((file, index) => {
+					const card = document.createElement('div');
+					card.className = 'video-card';
+					card.innerHTML = `
+						<video controls preload="metadata">
+							<source src="Portfolio-Images/usb-videos/${file}" type="video/mp4">
+						</video>
+						<p>Video ${index + 1}</p>
+					`;
+					videoGallery.appendChild(card);
+				});
+			</script>
+
+	</body>
+</html>
